@@ -36,3 +36,6 @@
 /* El wordmark emite luz blanca; el azul permanece en los anillos y acentos. */
 .hero-mark img{filter:drop-shadow(0 0 14px rgba(255,255,255,.98)) drop-shadow(0 0 38px rgba(255,255,255,.76)) drop-shadow(0 0 82px rgba(220,238,255,.55))}
 
+
+.hero-mark img{width:53.2%;left:23.4%}
+
