@@ -25,3 +25,10 @@
 .hero-mark{top:40%;left:50%;transform:translate(-50%,-50%)}
 .hero-mark img{left:0;top:0}
 @media(max-width:700px){.hero-mark{top:38%;left:50%;transform:translate(-50%,-50%)}}
+
+/* Reducir ligeramente solo el logotipo y dejar el halo en su escala actual. */
+.hero-mark img{width:95%;left:2.5%}
+
+
+.hero-mark img{width:76%;left:12%}
+
